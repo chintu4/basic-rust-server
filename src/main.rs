@@ -1,4 +1,4 @@
-use std::net::{TcpListener, TcpStream};
+use std::{io::Read, net::{TcpListener, TcpStream}};
 
 
 fn main() {
@@ -12,5 +12,7 @@ fn main() {
 }
 
 fn handle_connection(stream:TcpStream){
+let mut buffer =(0,1024);
+stream.read(&mut buffer).unwrap();
 
 }
